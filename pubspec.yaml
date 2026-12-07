@@ -1,0 +1,19 @@
+name: gamovex
+description: GAMOVEX mobile platform
+publish_to: 'none'
+version: 1.0.1+2
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/gamovex_logo.png
